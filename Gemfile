@@ -10,8 +10,8 @@ group :development, :test do
   gem "bundler"
   gem "overcommit", ">= 0.60"
   gem "rake"
-  gem "rubocop", ">= 1.38"
-  gem "rubocop-performance"
+  gem "rubocop", ">= 1.66.0"
+  gem "rubocop-performance", ">= 1.9.0"
   gem "yard-junk"
 end
 
